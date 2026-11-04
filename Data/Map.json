@@ -1,0 +1,65 @@
+{
+  "graph": {
+    "nodes": {
+      "Nxjz": {
+        "position": [
+          25076.492,
+          622.912,
+          -908.429
+        ],
+        "rotation": [
+          0.4246,
+          247.0,
+          0.0
+        ]
+      },
+      "jamesplotts/sylvatie/switch": {
+        "position": [
+          24851.828,
+          621.228,
+          -933.634
+        ],
+        "rotation": [
+          0.3111,
+          269.26,
+          0.0
+        ]
+      },
+      "jamesplotts/sylvatie/curve": {
+        "position": [
+          24971.743,
+          622.119,
+          -926.284
+        ],
+        "rotation": [
+          0.4246,
+          269.26,
+          0.0
+        ]
+      }
+    },
+    "segments": {
+      "S377": null,
+      "jamesplotts/sylvatie/main-west": {
+        "a": "N11c",
+        "b": "jamesplotts/sylvatie/switch",
+        "groupId": "sy-db"
+      },
+      "jamesplotts/sylvatie/main-east": {
+        "a": "jamesplotts/sylvatie/switch",
+        "b": "Ntbb",
+        "groupId": "sy-db"
+      },
+      "jamesplotts/sylvatie/tie-1": {
+        "a": "jamesplotts/sylvatie/switch",
+        "b": "jamesplotts/sylvatie/curve",
+        "groupId": "sylva-paperboard"
+      },
+      "jamesplotts/sylvatie/tie-2": {
+        "a": "jamesplotts/sylvatie/curve",
+        "b": "Nxjz",
+        "groupId": "sylva-paperboard"
+      }
+    }
+  }
+}
