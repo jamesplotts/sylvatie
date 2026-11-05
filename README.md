@@ -15,4 +15,4 @@ Before loading an existing save with it for the first time, move any cars off th
 
 ## How it works
 
-`Scripts/Data.rl` merges `Data/Map.json` into the base map when it loads. The new nodes and segments use `jamesplotts/sylvatie/...` ids so they can't clash with other mods. `tools/` has the Python used to compute the curve from the base map. It rebuilds the game's Bézier track and road curves to check the radius, the spacing to the main and the grade.
+`Scripts/Data.rl` merges `Data/Map.json` into the base map when it loads. The new nodes and segments use `jamesplotts/sylvatie/...` ids so they can't clash with other mods. `tools/` has the Python used to compute the curve (`design.py`) and the road move (`roadfix.py`) from the base map. It rebuilds the game's Bézier track and road curves to check the radius, the spacing to the main and the grade.

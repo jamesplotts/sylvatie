@@ -56,8 +56,7 @@ yaw = math.degrees(math.atan2(d[0], d[1])) % 360
 patch['sy-cross-road'] = {'params': {'points': {'r': {
     'position': [round(q[0]-cb[0], 4), round(c[1] + 0.05 - cb[1], 4), round(q[1]-cb[2], 4)],
     'rotation': [0.0, round(yaw, 4), 0.0]}}}}
-print(json.dumps(patch, indent=1))
-json.dump(patch, open('tools/roadpatch.json', 'w'), indent=2)
+print(json.dumps(patch, indent=1))   # goes in Data/Map.json under "objects"
 
 # Report: closest approach of the moved road to the tie and main, and heights.
 tmp_curves = road_curves(tmp, 60)
