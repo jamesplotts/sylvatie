@@ -5,6 +5,7 @@ A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard 
 - The new track runs about 5.8 m (track centers) from the main, curves no tighter than about 200 m, and comes down a 0.74% grade. That grade drops the 1.7 m between the old end of the stub and the main at the switch.
 - The main isn't moved. Its segment between the coal-track bridge and the depot-east switch is split in two around the new switch. The east half keeps the original segment id, S377, so the scene's marker on it still resolves. The other marker, M9i8, sat 7.5 m from the bridge end, which is now on the west half. Railroader logs a warning about it at startup ("Track marker M9i8 is not on the track"). It's a generic marker, which Railroader's AI engineer doesn't use, so the warning is harmless.
 - The old end of the stub is turned 8° toward the main so the extension keeps its spacing.
+- The road to the chip mill, which ran along the north side right where the extension goes, is moved about 9 m north of it and lowered to track height. Its short crossing to West Main Street is lengthened to meet it. The game shapes the ground under roads and track from their heights, so the terrain follows.
 
 ## Install
 
@@ -14,4 +15,4 @@ Before loading an existing save with it for the first time, move any cars off th
 
 ## How it works
 
-`Scripts/Data.rl` merges `Data/Map.json` into the base map when it loads. The new nodes and segments use `jamesplotts/sylvatie/...` ids so they can't clash with other mods. `tools/` has the Python used to compute the curve from the base map. It rebuilds the game's Bézier track curves to check the radius, the spacing to the main and the grade.
+`Scripts/Data.rl` merges `Data/Map.json` into the base map when it loads. The new nodes and segments use `jamesplotts/sylvatie/...` ids so they can't clash with other mods. `tools/` has the Python used to compute the curve from the base map. It rebuilds the game's Bézier track and road curves to check the radius, the spacing to the main and the grade.
