@@ -1,5 +1,7 @@
 # Sylva Paperboard Tie-In
 
+Source: https://github.com/jamesplotts/sylvatie
+
 A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard stub east of the Sylva depot used to end beside the main-line switch. This mod extends it west along the inside of the main's curve and ties it into the main with a new switch, about 40 m before the bridge by Sylva Coal & Lumber. Trains from the paperboard tracks can then head west toward Dillsboro and Whittier without running around through the depot switch.
 
 - The new track runs about 5.8 m (track centers) from the main, curves no tighter than about 200 m, and comes down a 0.74% grade. That grade drops the 1.7 m between the old end of the stub and the main at the switch.
