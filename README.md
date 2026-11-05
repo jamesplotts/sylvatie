@@ -3,7 +3,7 @@
 A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard stub east of the Sylva depot used to end beside the main-line switch. This mod extends it west along the inside of the main's curve and ties it into the main with a new switch, about 40 m before the bridge by Sylva Coal & Lumber. Trains from the paperboard tracks can then head west toward Dillsboro and Whittier without running around through the depot switch.
 
 - The new track runs about 5.8 m (track centers) from the main, curves no tighter than about 200 m, and comes down a 0.74% grade. That grade drops the 1.7 m between the old end of the stub and the main at the switch.
-- The main isn't moved. Its segment between the coal-track bridge and the depot-east switch is split in two around the new switch.
+- The main isn't moved. Its segment between the coal-track bridge and the depot-east switch is split in two around the new switch. The east half keeps the original segment id, S377, so the scene's marker on it still resolves. The other marker, M9i8, sat 7.5 m from the bridge end, which is now on the west half. Railroader logs a warning about it at startup ("Track marker M9i8 is not on the track"). It's a generic marker, which Railroader's AI engineer doesn't use, so the warning is harmless.
 - The old end of the stub is turned 8° toward the main so the extension keeps its spacing.
 
 ## Install

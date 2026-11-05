@@ -39,13 +39,12 @@
       }
     },
     "segments": {
-      "S377": null,
       "jamesplotts/sylvatie/main-west": {
         "a": "N11c",
         "b": "jamesplotts/sylvatie/switch",
         "groupId": "sy-db"
       },
-      "jamesplotts/sylvatie/main-east": {
+      "S377": {
         "a": "jamesplotts/sylvatie/switch",
         "b": "Ntbb",
         "groupId": "sy-db"
