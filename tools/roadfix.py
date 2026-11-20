@@ -4,7 +4,7 @@ import sys, json, math
 sys.path.insert(0, 'tools')
 from roadgeo import *
 
-OFF = float(sys.argv[1]) if len(sys.argv) > 1 else 9.0     # road centerline north of tie centerline
+OFF = float(sys.argv[1]) if len(sys.argv) > 1 else 15.0     # road centerline north of tie centerline
 RISE = 0.10                                               # road above rail node height
 
 def tie_at_x(x):
