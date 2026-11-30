@@ -10,6 +10,12 @@ A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard 
 - The old end of the stub is turned 8° toward the main so the extension keeps its spacing.
 - The road to the chip mill, which ran along the north side right where the extension goes, is moved about 9 m north of it and lowered to track height. Its short crossing to West Main Street is lengthened to meet it. The game shapes the ground under roads and track from their heights, so the terrain follows.
 
+## Changes
+
+- **0.1.3:** same track as 0.1.1. The Nexus page briefly had the Sylva Yard Crossover file in place of this mod; this release restores the Tie-In. (0.1.2 moved the chip mill road and was withdrawn.)
+- **0.1.1:** match the main's grade through the switch so the game builds it with a stand.
+- **0.1.0:** first release.
+
 ## Install
 
 Copy this folder (`Info.json`, `Data/`, `Scripts/`) to `Documents\Railroader\Mods\SylvaTie\`, then enable it under **Mods** on the main menu. It's a data mod, so it doesn't need "Allow Unsafe DLL Mods".
