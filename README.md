@@ -13,7 +13,7 @@ A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard 
 
 ## Changes
 
-- **0.1.3:** same track as 0.1.1. The Nexus page briefly had the Sylva Yard Crossover file in place of this mod; this release restores the Tie-In. (0.1.2 moved the chip mill road and was withdrawn.)
+- **0.1.3:** same track as 0.1.1. An earlier upload briefly had the Sylva Yard Crossover file in place of this mod; this release restores the Tie-In. (0.1.2 moved the chip mill road and was withdrawn.)
 - **0.1.1:** match the main's grade through the switch so the game builds it with a stand.
 - **0.1.0:** first release.
 
