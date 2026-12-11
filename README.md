@@ -1,5 +1,7 @@
 # Sylva Paperboard Tie-In
 
+**Download:** [railroadermods.com/mod/sylvatie](https://railroadermods.com/mod/sylvatie) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/sylvatie
 Download: https://github.com/jamesplotts/sylvatie/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=sylvatie
