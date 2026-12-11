@@ -4,6 +4,7 @@
 
 Source: https://github.com/jamesplotts/sylvatie
 Download: https://github.com/jamesplotts/sylvatie/releases
+
 A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard stub east of the Sylva depot used to end beside the main-line switch. This mod extends it west along the inside of the main's curve and ties it into the main with a new switch, about 40 m before the bridge by Sylva Coal & Lumber. Trains from the paperboard tracks can then head west toward Dillsboro and Whittier without running around through the depot switch.
 
 - The new track runs about 5.8 m (track centers) from the main, curves no tighter than about 200 m, and drops the 1.7 m from the old end of the stub to the main at the switch, at no more than 0.87%. Through the switch it follows the main's own grade. The game only builds a switch (points, frog and switch stand) if the inner rails of the two legs meet within 2 cm, height included. Version 0.1.0 missed that by about 3 cm, so the switch worked but was drawn as plain track with no stand.
