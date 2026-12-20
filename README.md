@@ -1,5 +1,7 @@
 # Sylva Paperboard Tie-In
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **Download:** [railroadermods.com/mod/sylvatie](https://railroadermods.com/mod/sylvatie) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
 
 Source: https://github.com/jamesplotts/sylvatie
@@ -27,3 +29,7 @@ Before loading an existing save with it for the first time, move any cars off th
 ## How it works
 
 `Scripts/Data.rl` merges `Data/Map.json` into the base map when it loads. The new nodes and segments use `jamesplotts/sylvatie/...` ids so they can't clash with other mods. `tools/` has the Python used to compute the curve (`design.py`) the road move (`roadfix.py`) and the frog check (`frogcheck.py`) from the base map. It rebuilds the game's Bézier track and road curves to check the radius, the spacing to the main and the grade.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
