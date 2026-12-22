@@ -1,2 +1,8 @@
-__pycache__/
 bin/
+obj/
+Paths.user
+*.user
+.vs/
+.vscode/
+__pycache__/
+Screenshot_*.png

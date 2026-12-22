@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- Folder containing Railroader.exe. Copy this file to Paths.user and edit. -->
+    <GameDir>$(HOME)/.local/share/Steam/steamapps/common/Railroader</GameDir>
+    <!-- Debug builds deploy here (pass -p:Deploy=false to skip). On Windows: Documents\Railroader\Mods\SylvaTie. -->
+    <ModDevDir>$(HOME)/.local/share/Steam/steamapps/compatdata/1683150/pfx/drive_c/users/steamuser/Documents/Railroader/Mods/SylvaTie</ModDevDir>
+  </PropertyGroup>
+</Project>

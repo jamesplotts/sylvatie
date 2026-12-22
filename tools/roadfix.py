@@ -53,9 +53,22 @@ for t in [k*0.1 for k in range(0, 400)]:
     if best is None or dd < best[0]: best = (dd, q, c)
 _, q, c = best
 yaw = math.degrees(math.atan2(d[0], d[1])) % 360
-patch['sy-cross-road'] = {'params': {'points': {'r': {
-    'position': [round(q[0]-cb[0], 4), round(c[1] + 0.05 - cb[1], 4), round(q[1]-cb[2], 4)],
-    'rotation': [0.0, round(yaw, 4), 0.0]}}}}
+# Intermediate point p on sy-cross-road where tie-2 crosses (0.097 m below railhead, matching n on Stvw).
+t2_pts = bez(N['jamesplotts/sylvatie/curve'], N['Nxjz'], 4000) if 'jamesplotts/sylvatie/curve' in N else tie
+best_p = None
+for tp in t2_pts:
+    t = (tp[0] - n_w[0]) * d[0] + (tp[2] - n_w[2]) * d[1]
+    perp = abs((tp[0] - n_w[0]) * (-d[1]) + (tp[2] - n_w[2]) * d[0])
+    if 0 <= t <= 20.0 and (best_p is None or perp < best_p[0]):
+        best_p = (perp, tp)
+_, tp = best_p
+patch['sy-cross-road'] = {'params': {'points': {
+    'p': {
+        'position': [round(tp[0]-cb[0], 4), round(tp[1] - 0.097 - cb[1], 4), round(tp[2]-cb[2], 4)],
+        'rotation': [0.0, round(yaw, 4), 0.0]},
+    'r': {
+        'position': [round(q[0]-cb[0], 4), round(c[1] + 0.05 - cb[1], 4), round(q[1]-cb[2], 4)],
+        'rotation': [0.0, round(yaw, 4), 0.0]}}}}
 print(json.dumps(patch, indent=1))   # goes in Data/Map.json under "objects"
 
 # Report: closest approach of the moved road to the tie and main, and heights.

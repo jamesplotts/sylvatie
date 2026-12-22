@@ -1,10 +1,11 @@
 {
   "identifier": "jamesplotts/sylva-paperboard-tie",
-  "version": "0.1.4",
+  "version": "__VERSION__",
   "name": "Sylva Paperboard Tie-In",
   "author": "jamesplotts",
   "url": "https://github.com/jamesplotts/sylvatie",
   "description": "Extends the short paperboard stub beside the main-line switch east of Sylva depot west along the main and ties it in with a new switch before the bridge by Sylva Coal & Lumber.",
+  "assemblies": ["SylvaTie.dll"],
   "dependencies": {
     "required": ["rr/game >=0.6.0"]
   }

@@ -98,6 +98,18 @@
     "sy-cross-road": {
       "params": {
         "points": {
+          "p": {
+            "position": [
+              -4.8694,
+              0.9473,
+              2.1861
+            ],
+            "rotation": [
+              0.0,
+              337.5112,
+              0.0
+            ]
+          },
           "r": {
             "position": [
               -8.0421,
