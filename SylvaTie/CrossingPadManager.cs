@@ -17,7 +17,7 @@ namespace SylvaTie
         private const string FallbackSourceMarkerId = "M8dx";
         private const string MarkerId = "jamesplotts-sylvatie-crossing";
         private const string SegmentId = "jamesplotts/sylvatie/tie-2";
-        private const float DistanceFromA = 92.22f;
+        private const float DistanceFromA = 92.21f;
 
         private static TrackConditionController _subscribedController;
 

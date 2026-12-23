@@ -5,7 +5,7 @@ sys.path.insert(0, 'tools')
 from roadgeo import *
 
 OFF = float(sys.argv[1]) if len(sys.argv) > 1 else 9.0     # road centerline north of tie centerline
-RISE = 0.10                                               # road above rail node height
+RISE = 0.0                                                # road at rail node height (yOffset=-0.05 puts roadbed just below)
 
 def tie_at_x(x):
     i = min(range(len(tie)), key=lambda k: abs(tie[k][0] - x))

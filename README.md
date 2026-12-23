@@ -16,6 +16,10 @@ A small track mod for Railroader 0.6 (Maintenance of Way). The short paperboard 
 
 ## Changelog
 
+### 0.2.1 (2026-12-23)
+- Lowered `Nxjz` (`622.311 m`) and `jamesplotts/sylvatie/curve` (`621.880 m`) so the tie-in track runs level with the adjacent main line (`Stvw`) at `sy-cross-road` (`0.01 cm` height difference instead of `+57 cm`, with the `0.86%` descent now spread cleanly along the 79.5 m paperboard lead `Swd2` from `Nj7z`).
+- Re-graded `sy-cross-road` and `sy-chipper-curve` to match so `sy-cross-road` runs dead flat across both tracks (`9.7 cm` below railhead, `12 cm` above ballast), eliminating the ramp that previously overlapped the main-line rail on one side and dipped below the new track's ballast on the other.
+
 ### 0.2.0 (2026-12-22)
 - Added a wooden grade crossing pad (`TrackCurveMeshBuilder`) and `TrackMarker(Crossing)` whistle trigger on the new tie-in track where it crosses the chip mill connector road (`sy-cross-road`), activating in sync with the Sylva Paperboard track group and MoW rail construction.
 - Added an intermediate road spline point on `sy-cross-road` at the tie-in crossing (`0.097 m` below railhead, matching the adjacent main-line crossing) so the roadway meets the crossing pad cleanly.
